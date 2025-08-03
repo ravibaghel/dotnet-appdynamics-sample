@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "eEkvIh0GPy7PCRmBwqM5DwOqj1TDcBIlb6NQFRcnGbM=",
+  "Source": "dotnet-appdynamics-sample",
+  "BasePath": "_content/dotnet-appdynamics-sample",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
